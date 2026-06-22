@@ -1,0 +1,1 @@
+<view class="classLayout pageBg data-v-f596177f"><custom-nav-bar wx:if="{{a}}" class="data-v-f596177f" u-i="f596177f-0" bind:__l="__l" u-p="{{a}}"></custom-nav-bar><view class="classify data-v-f596177f"><theme-item wx:for="{{b}}" wx:for-item="item" wx:key="a" class="data-v-f596177f" u-i="{{item.b}}" bind:__l="__l" u-p="{{item.c}}"></theme-item></view></view>

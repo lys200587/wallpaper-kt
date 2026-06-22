@@ -1,0 +1,1 @@
+<text wx:if="{{a}}" class="{{['uni-tag', 'data-v-b82e1e83', c]}}" style="{{d}}" bindtap="{{e}}">{{b}}</text>

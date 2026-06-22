@@ -1,0 +1,1 @@
+{"version":3,"file":"notice.js","sources":["D:/HBuilderX.5.05.2026032417/HBuilderX/plugins/uniapp-cli-vite/uniPage:/cGFnZXMvbm90aWNlL25vdGljZS52dWU"],"sourcesContent":["import MiniProgramPage from 'E:/前端开发vue3项目合集/咸虾米壁纸/1/wallpaper-kt/pages/notice/notice.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;AACA,GAAG,WAAW,eAAe;"}
